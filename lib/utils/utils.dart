@@ -34,6 +34,7 @@ class StaticUtils {
     "https://img.icons8.com/android/480/ffffff/twitter.png",
     "https://img.icons8.com/metro/308/ffffff/linkedin.png",
     "https://img.icons8.com/material-rounded/384/ffffff/github.png",
+    "https://img.icons8.com/ios-filled/50/fiverr--v2.png"
   ];
 
   static const List<String> socialLinks = [
@@ -42,6 +43,7 @@ class StaticUtils {
     "https://twitter.com/azix_khan1",
     "https://www.linkedin.com/in/azixkhan",
     "https://github.com/azix-khan",
+    "https://www.fiverr.com/azix_khan"
   ];
 
   static const String resume =

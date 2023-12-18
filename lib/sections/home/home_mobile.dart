@@ -57,9 +57,7 @@ class HomeMobile extends StatelessWidget {
                 Text(
                   "A z i z",
                   style: AppText.h3b!.copyWith(
-                    //
                     height: 1,
-                    //
                   ),
                 ),
                 Text(

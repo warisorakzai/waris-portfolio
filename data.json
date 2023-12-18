@@ -1,48 +1,47 @@
 {
-    "name": "Muhammad Hamza",
-    "email": "hamza@mhmz.dev",
+    "name": "Aziz Ur Rahman",
+    "email": "azixkhan.55@gmail.com",
     "subtitles": [
         "Flutter Developer",
-        "Technical Writer",
+        "A Friend :)",
         "UI/UX Designer"
     ],
-    "blackWhitePhotoURL": "https://drive.google.com/uc?export=view&id=1np1Or8kvpEmH5ghkFN5GJGqU8VAQRUCH",
-    "coloredPhotoURL": "https://drive.google.com/uc?export=view&id=1wE4FRqC9bRrzOqS64b48--ykLK1yklTJ",
+    "blackWhitePhotoURL": "https://drive.google.com/file/d/1tnO1sV9pVi22naMlBUcWZdNrbQOjGezI/view?usp=sharing",
+    "coloredPhotoURL": "https://drive.google.com/file/d/1Mt2KBorHWjmd--9DwJX8Ac7WDORzqiBc/view?usp=sharing",
     "socialLinks": [
         {
             "platform": "facebook",
-            "url": "https://facebook.com/mhmzdev"
+            "url": "https://facebook.com/azix.khan.94"
         },
         {
             "platform": "instagram",
-            "url": "https://instagram.com/mhmzdev"
+            "url": "https://instagram.com/azix_khan"
         },
         {
             "platform": "twitter",
-            "url": "https://twitter.com/mhmzdev"
+            "url": "https://twitter.com/azix_khan1"
         },
         {
             "platform": "linkedin",
-            "url": "https://linkedin.com/in/mhmzdev"
+            "url": "https://www.linkedin.com/in/azixkhan"
         },
         {
             "platform": "github",
-            "url": "https://github.com/mhmzdev"
+            "url": "https://github.com/azix-khan"
         },
         {
-            "platform": "medium",
-            "url": "https://mhamzadev.medium.com/"
+            "platform": "fiverr",
+            "url": "https://fiverr.com/azix_khan"
         }
     ],
-    "aboutMeHeadline": "I'm Muhammad Hamza, a Flutter developer, Technical Writer and UI/UX Designer.",
-    "aboueMeDetails": "I'm a Final Year Computer Science student enrolled in COMSATS University, Islamabad. I have been developing mobile apps for over 2 years now. I have worked in teams for various startups and helped them in launching their prototypes and got valuable learning experience. I'm a former Google DSC lead and also CEO/Co-Founder Flutter Islamabad, Pakistan.",
+    "aboutMeHeadline": "I'm Aziz Ur Rahman, a Flutter developer and UI/UX Designer.",
+    "aboueMeDetails": "A Highly motivated Software Engineering student with a passion for mobile app development using Flutter and Dart. Proficient in object-oriented programming and data structures. Passionate about creating efficient and innovative solutions to meet user needs. Committed to delivering high-quality projects and continuously learning and adapting new technologies. I have been developing mobile apps for over 6 months now. I have worked in teams for various startups and helped them in launching their prototypes and got valuable learning experience. Currently working as junior flutter developer at ExtendZtech.",
     "technologies": [
         "Flutter",
         "Dart",
         "Python",
-        "Java",
-        "C++",
-        "Flask"
+        "GitHub",
+        "C++"
     ],
     "services": [
         {
@@ -52,8 +51,8 @@
         },
         {
             "icon": "assets/services/ui.png",
-            "name": "UI/UX Designing",
-            "description": "Modern UI/UX Designing\n- Adobe XD\n- Mobile & Web designs\n- Interactive UI designs\n- Responsiveness\n- Promo Videos and more..!"
+            "name": "UI/UX to Life",
+            "description": "Modern UI to life\n- Figma\n- Mobile & Web designs\n- Interactive UI designs\n- Responsiveness\n- Promo Videos and more..!"
         },
         {
             "icon": "assets/services/rapid.png",
@@ -62,8 +61,8 @@
         },
         {
             "icon": "assets/services/blog.png",
-            "name": "Technical Blog Writing",
-            "description": "Technical Blog writing\n- Medium blogs\n- Soothing header images\n- SEO friendly\n- Researched topics and more..!"
+            "name": "iOS and Desktop Development",
+            "description": "iOS and Desktop Development\n- UI/UX\n- Cross-platform\n- App Store\n- Multiple desktop devices and more..!"
         },
         {
             "icon": "assets/services/open.png",
@@ -72,7 +71,7 @@
         }
     ],
     "hireMe": {
-        "whatsapp": "923460159889"
+        "whatsapp": "923189065233"
     },
     "projects": [
         {
@@ -145,15 +144,15 @@
     "contact": [
         {
             "param": "address",
-            "value": "Attock, Pakistan"
+            "value": "Charsadda, Pakistan"
         },
         {
             "param": "phone",
-            "value": "+92 346 0159889"
+            "value": "+92 318 9065233"
         },
         {
             "param": "email",
-            "value": "hamza.6.shakeel@gmail.com"
+            "value": "azixkhan.55@gmail.com"
         }
     ]
 }

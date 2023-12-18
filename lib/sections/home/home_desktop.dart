@@ -70,15 +70,14 @@ class HomeDesktop extends StatelessWidget {
                 Text(
                   "A z i z",
                   style: AppText.h1!.copyWith(
-                    fontFamily: 'Montserrat',
-                    fontSize: AppDimensions.normalize(25),
-                    fontWeight: FontWeight.w100,
+                    height: 1,
                   ),
                 ),
                 Text(
                   "Ur Rahman",
                   style: AppText.h1b!.copyWith(
-                    fontSize: AppDimensions.normalize(25),
+                    fontFamily: 'Montserrat',
+                    fontWeight: FontWeight.w100,
                     height: 1,
                   ),
                 ),
