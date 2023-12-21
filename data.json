@@ -60,12 +60,12 @@
             "description": "Rapid Prototype via Flutter\n- Working MVP\n- Quick & Working prototype"
         },
         {
-            "icon": "assets/services/blog.png",
+            "icon": "assets/services/ios-desktop.png",
             "name": "iOS and Desktop Development",
             "description": "iOS and Desktop Development\n- UI/UX\n- Cross-platform\n- App Store\n- Multiple desktop devices and more..!"
         },
         {
-            "icon": "assets/services/open.png",
+            "icon": "assets/services/eurowings.png",
             "name": "Open Source - GitHub",
             "description": "Open source GitHub Projects\n- Awesome README.md\n- Well documented\n- Header images and more...!"
         }
@@ -117,7 +117,7 @@
             "description": "SELF-EVALUATION is an app I designed to streamline your self-assessment journey, offering secure authentication and real-time data interaction powered by Firebase. Experience an intuitive interface that enhances your personal growth and development with seamless ease."
         },
         {
-            "title": "Threads ",
+            "title": "Threads UI",
             "iconUrl": "assets/projects/threads.png",
             "bannerUrl": "",
             "description": "An amazing Ui of threads App developed using Flutter. Having functionality of different assets."
@@ -138,7 +138,7 @@
             "title": "Euro Wings",
             "iconUrl": "assets/services/eurowings.png",
             "bannerUrl": "",
-            "description": "Its my resturent appication, web app and desktop application also. A food ordering app, the whole design I developed here is an inspiration for me."
+            "description": "It's my resturent appication, web app and desktop application also. A food ordering app, the whole design I developed here is an inspiration for me."
         }
     ],
     "contact": [
