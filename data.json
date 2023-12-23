@@ -62,10 +62,10 @@
         {
             "icon": "assets/services/ios-desktop.png",
             "name": "iOS and Desktop Development",
-            "description": "iOS and Desktop Development\n- UI/UX\n- Cross-platform\n- App Store\n- Multiple desktop devices and more..!"
+            "description": "iOS and Desktop Development\n- UI/UX\n- Cross-platform\n- App Store\n- Multiple desktop devices and many more..!"
         },
         {
-            "icon": "assets/services/eurowings.png",
+            "icon": "assets/services/open.png",
             "name": "Open Source - GitHub",
             "description": "Open source GitHub Projects\n- Awesome README.md\n- Well documented\n- Header images and more...!"
         }

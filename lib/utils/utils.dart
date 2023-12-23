@@ -15,18 +15,18 @@ class StaticUtils {
   static const String blackWhitePhoto = 'assets/photos/black-white.png';
 
   // work
-  static const String dsc = 'assets/work/dsc.png';
-  static const String sastaticket = 'assets/work/st.png';
-  static const String university = 'assets/work/cui.png';
-  static const String fullterIsb = 'assets/work/flutterIsl.png';
+  static const String extendztech = 'assets/work/extendztech.png';
+  static const String encoder = 'assets/work/encoder.png';
+  static const String cusit = 'assets/work/cusit.png';
+  static const String internee = 'assets/work/internee.png';
 
   // services
   static const String uiux = 'assets/services/ui.png';
-  static const String blog = 'assets/services/blog.png';
+  static const String iosdesktop = 'assets/services/ios-desktop.png';
   static const String appDev = 'assets/services/app.png';
   static const String rapid = 'assets/services/rapid.png';
-  static const String openSource = 'assets/services/eurowings.png';
-  static const String openSourceBlack = 'assets/services/eurowings.png';
+  static const String openSource = 'assets/services/open.png';
+  static const String openSourceBlack = 'assets/services/open_b.png';
 
   static const List<String> socialIconURL = [
     "https://img.icons8.com/metro/208/ffffff/facebook-new--v2.png",

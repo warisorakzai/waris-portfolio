@@ -2,10 +2,10 @@ import 'package:azixkhan/utils/utils.dart';
 
 class WorkUtils {
   static const List<String> logos = [
-    StaticUtils.university,
-    StaticUtils.fullterIsb,
-    StaticUtils.dsc,
-    StaticUtils.sastaticket,
+    StaticUtils.cusit,
+    StaticUtils.internee,
+    StaticUtils.encoder,
+    StaticUtils.extendztech,
   ];
 
   static const List<String> communityLinks = [
