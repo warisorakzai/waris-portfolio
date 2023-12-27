@@ -15,10 +15,10 @@ class StaticUtils {
   static const String blackWhitePhoto = 'assets/photos/black-white.png';
 
   // work
-  static const String extendztech = 'assets/work/extendztech.png';
+  static const String extendztech = 'assets/work/extendztech.jpg';
   static const String encoder = 'assets/work/encoder.png';
   static const String cusit = 'assets/work/cusit.png';
-  static const String internee = 'assets/work/internee.png';
+  static const String internee = 'assets/work/internee.jpg';
 
   // services
   static const String uiux = 'assets/services/ui.png';
