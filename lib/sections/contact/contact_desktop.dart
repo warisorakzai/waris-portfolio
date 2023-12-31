@@ -6,7 +6,7 @@ import 'package:azixkhan/widget/custom_text_heading.dart';
 import 'package:azixkhan/widget/project_card.dart';
 
 class ContactDesktop extends StatelessWidget {
-  const ContactDesktop({Key? key}) : super(key: key);
+  const ContactDesktop({super.key});
 
   @override
   Widget build(BuildContext context) {

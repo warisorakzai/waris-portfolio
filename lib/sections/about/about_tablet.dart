@@ -12,7 +12,7 @@ import 'package:azixkhan/widget/community_button.dart';
 import 'package:azixkhan/widget/tech_widget.dart';
 
 class AboutTab extends StatelessWidget {
-  const AboutTab({Key? key}) : super(key: key);
+  const AboutTab({super.key});
 
   @override
   Widget build(BuildContext context) {

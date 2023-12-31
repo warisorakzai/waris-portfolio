@@ -14,7 +14,7 @@ import 'package:azixkhan/widget/community_button.dart';
 import 'package:azixkhan/widget/tech_widget.dart';
 
 class AboutMobile extends StatelessWidget {
-  const AboutMobile({Key? key}) : super(key: key);
+  const AboutMobile({super.key});
 
   @override
   Widget build(BuildContext context) {
