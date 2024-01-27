@@ -11,6 +11,7 @@ class HomeMobile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Size size = MediaQuery.of(context).size;
+    ThemeData theme = Theme.of(context); // Get the current theme
 
     return SizedBox(
       height: size.height * 1.02,
@@ -22,7 +23,8 @@ class HomeMobile extends StatelessWidget {
             child: Opacity(
               opacity: 0.9,
               child: Image.asset(
-                StaticUtils.blackWhitePhoto,
+                // getting the image on the current theme
+                StaticUtils.getImagePath(theme.brightness),
                 height: AppDimensions.normalize(150),
               ),
             ),

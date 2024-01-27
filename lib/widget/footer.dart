@@ -17,10 +17,10 @@ class Footer extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             const Text(
-              "Developed in 💙 with ",
+              "Developed with 💙 in ",
             ),
             InkWell(
-              onTap: () => openURL("https://github.com/azix-khan/azixkhan"),
+              onTap: () => openURL("https://github.com/azix-khan/"),
               child: const Text(
                 "Flutter",
                 style: TextStyle(color: Colors.blue),

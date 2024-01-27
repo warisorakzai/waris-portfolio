@@ -118,7 +118,7 @@ class AboutTab extends StatelessWidget {
                   ),
                   AboutMeData(
                     data: "From",
-                    information: "Peshawar, PK",
+                    information: "KPK, Pakistan",
                   ),
                 ],
               ),

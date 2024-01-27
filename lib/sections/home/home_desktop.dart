@@ -12,6 +12,7 @@ class HomeDesktop extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Size size = MediaQuery.of(context).size;
+    ThemeData theme = Theme.of(context); // Get the current theme
 
     return Container(
       height: size.height * 1.025,
@@ -28,7 +29,8 @@ class HomeDesktop extends StatelessWidget {
                 delay: const Duration(seconds: 1),
                 duration: const Duration(milliseconds: 800),
                 child: Image.asset(
-                  StaticUtils.blackWhitePhoto,
+                  // getting the image on the current theme
+                  StaticUtils.getImagePath(theme.brightness),
                   height: size.width < 1200
                       ? size.height * 0.8
                       : size.height * 0.85,

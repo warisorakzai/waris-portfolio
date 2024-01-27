@@ -12,6 +12,7 @@ class HomeTab extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Size size = MediaQuery.of(context).size;
+    ThemeData theme = Theme.of(context); // Get the current theme
 
     return SizedBox(
       height: size.height * 1.02,
@@ -27,7 +28,8 @@ class HomeTab extends StatelessWidget {
                 delay: const Duration(seconds: 1),
                 duration: const Duration(milliseconds: 800),
                 child: Image.asset(
-                  StaticUtils.blackWhitePhoto,
+                  // getting the image on the current theme
+                  StaticUtils.getImagePath(theme.brightness),
                   height: size.width < 1200
                       ? size.height * 0.75
                       : size.height * 0.85,

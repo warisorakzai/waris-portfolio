@@ -13,12 +13,19 @@ class StaticUtils {
   static const String mobilePhoto = 'assets/photos/mobile.png';
   static const String coloredPhoto = 'assets/photos/colored.png';
   static const String blackWhitePhoto = 'assets/photos/black-white.png';
+  static const String colorLightPhoto = 'assets/photos/color-light.png';
+
+// getting the image on the current theme
+  static String getImagePath(Brightness currentTheme) {
+    return ThemeUtils.getImagePath(currentTheme);
+  }
 
   // work
   static const String extendztech = 'assets/work/extendztech.jpg';
   static const String encoder = 'assets/work/encoder.png';
   static const String cusit = 'assets/work/cusit.png';
   static const String internee = 'assets/work/internee.jpg';
+  static const String growintern = 'assets/work/growintern.png';
 
   // services
   static const String uiux = 'assets/services/ui.png';
@@ -61,4 +68,13 @@ class BodyUtils {
     Contact(),
     Footer(),
   ];
+}
+
+// image change according to the theme
+class ThemeUtils {
+  static String getImagePath(Brightness currentTheme) {
+    return currentTheme == Brightness.light
+        ? 'assets/photos/color-light.png'
+        : 'assets/photos/black-white.png';
+  }
 }

@@ -6,14 +6,22 @@ class WorkUtils {
     StaticUtils.internee,
     StaticUtils.encoder,
     StaticUtils.extendztech,
+    StaticUtils.growintern,
   ];
 
   static const List<String> communityLinks = [
     "https://www.cusit.edu.pk/",
     "https://www.internee.pk/",
     "https://www.encoderbytes.com/",
-    "https://www.extendztech.com/"
+    "https://www.extendztech.com/",
+    "https://www.growintern.com/",
   ];
 
-  static const List<double> communityLogoHeight = [60.0, 70.0, 30.0, 70.0];
+  static const List<double> communityLogoHeight = [
+    60.0,
+    90.0,
+    60.0,
+    70.0,
+    60.0
+  ];
 }
