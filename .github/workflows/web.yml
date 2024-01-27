@@ -16,7 +16,7 @@ jobs:
       - name: Set Up Flutter
         uses: subosito/flutter-action@v2
         with:
-          baseHref: /azixkhan/
+              baseHref: /azixkhan/
 
       - name: Install Dependencies
         run: flutter pub get
