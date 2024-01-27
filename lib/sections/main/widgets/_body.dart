@@ -1,9 +1,11 @@
+// ignore_for_file: unused_element
+
 part of '../main_section.dart';
 
 class _Body extends StatelessWidget {
   const _Body({
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

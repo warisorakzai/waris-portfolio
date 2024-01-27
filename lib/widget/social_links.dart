@@ -10,9 +10,11 @@ class SocialLinks extends StatelessWidget {
   const SocialLinks({
     super.key,
   });
+
   @override
   Widget build(BuildContext context) {
     final appProvider = Provider.of<AppProvider>(context);
+
     return Wrap(
       runSpacing: AppDimensions.normalize(10),
       alignment: WrapAlignment.center,
@@ -21,6 +23,7 @@ class SocialLinks extends StatelessWidget {
           .entries
           .map(
             (e) => Padding(
+              // padding based on screen size
               padding:
                   Responsive.isMobile(context) ? Space.all(0.2, 0) : Space.h!,
               child: IconButton(
@@ -31,7 +34,7 @@ class SocialLinks extends StatelessWidget {
                   color: appProvider.isDark ? Colors.white : Colors.black,
                   height: Responsive.isMobile(context)
                       ? AppDimensions.normalize(10)
-                      : null,
+                      : AppDimensions.normalize(20), // height for desktop
                 ),
                 iconSize: Responsive.isMobile(context)
                     ? AppDimensions.normalize(10)

@@ -1,3 +1,5 @@
+// ignore_for_file: unused_element
+
 part of '../main_section.dart';
 
 class _MobileDrawer extends StatelessWidget {
