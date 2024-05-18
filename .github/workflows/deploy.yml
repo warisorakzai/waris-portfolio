@@ -3,7 +3,7 @@ name: Deploy Flutter Web App to GitHub Pages
 on:
   push:
     branches:
-      - main  # Trigger the workflow on push to the main branch
+      - main
 
 jobs:
   build-and-deploy:
@@ -19,8 +19,14 @@ jobs:
         echo "$HOME/flutter/bin" >> $GITHUB_PATH
         flutter/bin/flutter doctor
 
+    - name: Upgrade Flutter
+      run: flutter/bin/flutter upgrade
+
     - name: Install dependencies
       run: flutter/bin/flutter pub get
+
+    - name: Clean project
+      run: flutter/bin/flutter clean
 
     - name: Build web app
       run: flutter/bin/flutter build web
