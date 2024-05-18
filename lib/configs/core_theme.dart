@@ -11,13 +11,14 @@ final themeLight = ThemeData(
   highlightColor: Colors.black,
   canvasColor: Colors.white,
   fontFamily: fontFamily,
-  backgroundColor: Colors.white,
   splashColor: Colors.transparent,
   scaffoldBackgroundColor: Colors.white,
-  colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.red).copyWith(
-    secondary: Colors.black,
-    brightness: Brightness.light,
-  ),
+  colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.red)
+      .copyWith(
+        secondary: Colors.black,
+        brightness: Brightness.light,
+      )
+      .copyWith(background: Colors.white),
 );
 
 final themeDark = ThemeData(
@@ -28,15 +29,16 @@ final themeDark = ThemeData(
   canvasColor: Colors.grey[900], // Change canvasColor to a dark color
   fontFamily: fontFamily,
   splashColor: Colors.transparent,
-  backgroundColor: Colors.grey[800],
   scaffoldBackgroundColor: Colors.black,
-  colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.red).copyWith(
-    secondary: const Color(0xffffdf00),
-    brightness: Brightness.dark,
-    // to adjust text colors here
-    onPrimary: Colors.white, // Text color on primary color
-    onSecondary: Colors.white, // Text color on secondary color
-    onBackground: Colors.white, // Text color on background
-    onSurface: Colors.white, // Text color on surface
-  ),
+  colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.red)
+      .copyWith(
+        secondary: const Color(0xffffdf00),
+        brightness: Brightness.dark,
+        // to adjust text colors here
+        onPrimary: Colors.white, // Text color on primary color
+        onSecondary: Colors.white, // Text color on secondary color
+        onBackground: Colors.white, // Text color on background
+        onSurface: Colors.white, // Text color on surface
+      )
+      .copyWith(background: Colors.grey[800]),
 );
