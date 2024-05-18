@@ -3,7 +3,7 @@ name: Deploy Flutter Web App to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - main  # Trigger the workflow on push to the main branch
 
 jobs:
   build-and-deploy:
@@ -13,23 +13,16 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v2
 
-    - name: Install Flutter
-      run: |
-        git clone https://github.com/flutter/flutter.git -b stable --depth 1
-        echo "$HOME/flutter/bin" >> $GITHUB_PATH
-        flutter/bin/flutter doctor
-
-    - name: Upgrade Flutter
-      run: flutter/bin/flutter upgrade
+    - name: Set up Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: 'stable'
 
     - name: Install dependencies
-      run: flutter/bin/flutter pub get
-
-    - name: Clean project
-      run: flutter/bin/flutter clean
+      run: flutter pub get
 
     - name: Build web app
-      run: flutter/bin/flutter build web
+      run: flutter build web
 
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v3
