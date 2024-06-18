@@ -4,9 +4,10 @@ import 'app_core_theme.dart';
 
 class AppTheme {
   static final _core = AppCoreTheme(
-    shadowSub: const Color(0xffE50914).withAlpha(100),
-    primary: const Color(0xffE50914),
-    primaryLight: const Color(0xffE50914).withAlpha(100),
+    shadowSub: const Color(0xff00BFFF).withAlpha(100),
+    primary: const Color(0xff00BFFF),
+    primaryLight: const Color(0xff00BFFF).withAlpha(100),
+    primaryDark: const Color(0xffE50914),
     textSub: const Color(0xff141414),
     textSub2: const Color(0xff696969),
   );

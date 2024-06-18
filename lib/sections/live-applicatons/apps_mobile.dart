@@ -1,14 +1,12 @@
+import 'package:azixkhan/utils/apps_utils.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:azixkhan/configs/configs.dart';
-import 'package:azixkhan/constants.dart';
-import 'package:azixkhan/utils/project_utils.dart';
-import 'package:azixkhan/utils/utils.dart';
 import 'package:azixkhan/widget/custom_text_heading.dart';
 import 'package:azixkhan/widget/project_card.dart';
 
-class PortfolioMobileTab extends StatelessWidget {
-  const PortfolioMobileTab({super.key});
+class AppsMobileTab extends StatelessWidget {
+  const AppsMobileTab({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,20 +14,21 @@ class PortfolioMobileTab extends StatelessWidget {
     return Column(
       children: [
         const CustomSectionHeading(
-          text: "\nPortfolio",
+          text: "\nAvailable Apps",
         ),
         const CustomSectionSubHeading(
-          text: "Here are few samples of my previous work :)\n\n",
+          text:
+              "Here are a few apps that I worked on, which are available on the App Store and Google Play Store :)\n\n",
         ),
         CarouselSlider.builder(
-          itemCount: ProjectUtils.titles.length,
+          itemCount: AppsUtils.titles.length,
           itemBuilder: (BuildContext context, int itemIndex, int i) => Padding(
             padding: const EdgeInsets.symmetric(vertical: 15.0),
             child: ProjectCard(
-              projectIcon: ProjectUtils.icons[i],
-              projectLink: ProjectUtils.links[i],
-              projectTitle: ProjectUtils.titles[i],
-              projectDescription: ProjectUtils.description[i],
+              projectIcon: AppsUtils.icons[i],
+              projectLink: AppsUtils.links[i],
+              projectTitle: AppsUtils.titles[i],
+              projectDescription: AppsUtils.description[i],
             ),
           ),
           options: CarouselOptions(
@@ -43,17 +42,17 @@ class PortfolioMobileTab extends StatelessWidget {
           ),
         ),
         Space.y!,
-        SizedBox(
-          height: AppDimensions.normalize(14),
-          width: AppDimensions.normalize(50),
-          child: OutlinedButton(
-            onPressed: () => openURL(StaticUtils.gitHub),
-            child: Text(
-              'See More',
-              style: AppText.l1b,
-            ),
-          ),
-        )
+        // SizedBox(
+        //   height: AppDimensions.normalize(14),
+        //   width: AppDimensions.normalize(50),
+        //   child: OutlinedButton(
+        //     onPressed: () => openURL(StaticUtils.gitHub),
+        //     child: Text(
+        //       'See More',
+        //       style: AppText.l1b,
+        //     ),
+        //   ),
+        // )
       ],
     );
   }

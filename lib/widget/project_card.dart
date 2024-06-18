@@ -68,7 +68,7 @@ class ProjectCardState extends State<ProjectCard> {
               ? [
                   BoxShadow(
                     color: AppTheme.c!.primary!.withAlpha(100),
-                    blurRadius: 12.0,
+                    blurRadius: 30.0,
                     offset: const Offset(0.0, 0.0),
                   )
                 ]
@@ -113,7 +113,7 @@ class ProjectCardState extends State<ProjectCard> {
                 widget.projectIconData != null
                     ? Icon(
                         widget.projectIconData,
-                        color: AppTheme.c!.primary!,
+                        color: AppTheme.c!.primaryDark!,
                         size: height * 0.1,
                       )
                     : Container(),

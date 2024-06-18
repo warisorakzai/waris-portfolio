@@ -1,8 +1,9 @@
+import 'package:azixkhan/sections/live-applicatons/apps.dart';
 import 'package:flutter/material.dart';
 import 'package:azixkhan/sections/about/about.dart';
 import 'package:azixkhan/sections/contact/contact.dart';
 import 'package:azixkhan/sections/home/home.dart';
-import 'package:azixkhan/sections/portfolio/portfolio.dart';
+import 'package:azixkhan/sections/projects/projects.dart';
 import 'package:azixkhan/sections/services/services.dart';
 import 'package:azixkhan/widget/footer.dart';
 
@@ -54,7 +55,7 @@ class StaticUtils {
   ];
 
   static const String resume =
-      'https://drive.google.com/file/d/1HU2wiy4E13q0f_bmy9vvAqGqlj6BNzCB/view?usp=sharing';
+      'https://drive.google.com/file/d/10RWY4FA6GZRn1qK35RmD8iDhyc9e5BfM/view?usp=sharing';
 
   static const String gitHub = 'https://github.com/azix-khan';
 }
@@ -64,7 +65,8 @@ class BodyUtils {
     HomePage(),
     About(),
     Services(),
-    Portfolio(),
+    Apps(),
+    Projects(),
     Contact(),
     Footer(),
   ];

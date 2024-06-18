@@ -83,6 +83,7 @@ flutter:
     - assets/photos/
     - assets/services/
     - assets/projects/
+    - assets/apps/
 
     - data.json
 

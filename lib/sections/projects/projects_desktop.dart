@@ -6,14 +6,14 @@ import 'package:azixkhan/utils/utils.dart';
 import 'package:azixkhan/widget/custom_text_heading.dart';
 import 'package:azixkhan/widget/project_card.dart';
 
-class PortfolioDesktop extends StatefulWidget {
-  const PortfolioDesktop({super.key});
+class ProjectsDesktop extends StatefulWidget {
+  const ProjectsDesktop({super.key});
 
   @override
-  State<PortfolioDesktop> createState() => _PortfolioDesktopState();
+  State<ProjectsDesktop> createState() => _ProjectsDesktopState();
 }
 
-class _PortfolioDesktopState extends State<PortfolioDesktop> {
+class _ProjectsDesktopState extends State<ProjectsDesktop> {
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -21,7 +21,7 @@ class _PortfolioDesktopState extends State<PortfolioDesktop> {
       child: Column(
         children: [
           const CustomSectionHeading(
-            text: "\nPortfolio",
+            text: "\nOpen Source Projects",
           ),
           const CustomSectionSubHeading(
             text: "Here are few samples of my previous work :)\n\n",
