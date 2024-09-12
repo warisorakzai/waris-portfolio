@@ -46,7 +46,7 @@ class StaticUtils {
   ];
 
   static const List<String> socialLinks = [
-    "https://www.facebook.com/azix.khan.94",
+    "https://www.facebook.com/azixkhan55",
     "https://www.instagram.com/azix_khan",
     "https://twitter.com/azix_khan1",
     "https://www.linkedin.com/in/azixkhan",
