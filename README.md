@@ -20,11 +20,11 @@ samples, guidance on mobile development, and a full API reference.
 
 flutter clean
 flutter pub get
-flutter build web --base-href /azixkhan.github.io/ --release
+flutter build web --base-href /azix-khan.github.io/ --release
 
 cd build/web
 git init
 git add .
 git commit -m "Deploy 1"
-git remote add origin https://github.com/azix-khan/azixkhan.github.io.git
+git remote add origin https://github.com/azix-khan/azix-khan.github.io.git
 git push -u origin main
