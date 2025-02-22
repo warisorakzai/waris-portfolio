@@ -25,6 +25,7 @@ class StaticUtils {
   static const String extendztech = 'assets/work/extendztech.jpg';
   static const String encoder = 'assets/work/encoder.png';
   static const String cusit = 'assets/work/cusit.png';
+  static const String autop = 'assets/work/autop.jpg';
   static const String internee = 'assets/work/internee.jpg';
   static const String growintern = 'assets/work/growintern.png';
 
@@ -51,7 +52,8 @@ class StaticUtils {
     "https://twitter.com/azix_khan1",
     "https://www.linkedin.com/in/azixkhan",
     "https://github.com/azix-khan",
-    "https://www.fiverr.com/azix_khan"
+    "https://www.fiverr.com/azix_khan",
+    // "https://profile.indeed.com/p/azizu-lbs8ss0"
   ];
 
   static const String resume =
