@@ -6,7 +6,7 @@ class AppsUtils {
     "assets/apps/not-much.png",
     "assets/apps/linguamanta.png",
     "assets/apps/tourism-pakistan.jpg",
-    "assets/apps/together.png",
+    "assets/apps/together1.png",
   ];
 
   static const List<String> icons = [
@@ -16,7 +16,7 @@ class AppsUtils {
     "assets/apps/not-much-logo.png",
     "assets/apps/linguamanta-logo.jpg",
     "assets/apps/tourism-pakistan-logo.jpg",
-    "assets/apps/together-logo.jpg",
+    "assets/apps/together-logo.png",
   ];
 
   static const List<String> titles = [
@@ -36,7 +36,7 @@ class AppsUtils {
     "Not Much, All services on your finger tips.",
     "Language learning application that can help you while traveling different countries.",
     "An app that can guide you while traveling in different cities of Pakistan using Google Maps.",
-    "Get Together with Together, an social app built from scratch using flutter and firebase.",
+    "Together – a full-stack social media app featuring authentication, profiles, posts, likes, comments, follows, search, and theming, built from scratch using Flutter with BLoC state management and Firebase backend.",
   ];
 
   static const List<String> links = [
