@@ -6,6 +6,7 @@ class AppsUtils {
     "assets/apps/not-much.png",
     "assets/apps/linguamanta.png",
     "assets/apps/tourism-pakistan.jpg",
+    "assets/apps/together.png",
   ];
 
   static const List<String> icons = [
@@ -15,6 +16,7 @@ class AppsUtils {
     "assets/apps/not-much-logo.png",
     "assets/apps/linguamanta-logo.jpg",
     "assets/apps/tourism-pakistan-logo.jpg",
+    "assets/apps/together-logo.jpg",
   ];
 
   static const List<String> titles = [
@@ -24,6 +26,7 @@ class AppsUtils {
     "Not Much",
     "Linguamanta",
     "Tourism Pakistan",
+    "Together",
   ];
 
   static const List<String> description = [
@@ -33,6 +36,7 @@ class AppsUtils {
     "Not Much, All services on your finger tips.",
     "Language learning application that can help you while traveling different countries.",
     "An app that can guide you while traveling in different cities of Pakistan using Google Maps.",
+    "Get Together with Together, an social app built from scratch using flutter and firebase.",
   ];
 
   static const List<String> links = [
@@ -42,5 +46,6 @@ class AppsUtils {
     "https://play.google.com/store/apps/",
     "https://www.apple.com/app-store/lingaumanta",
     "https://github.com/azix-khan?tab=repositories",
+    "https://together-38380.web.app/",
   ];
 }
