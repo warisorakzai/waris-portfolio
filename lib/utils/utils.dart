@@ -57,7 +57,7 @@ class StaticUtils {
   ];
 
   static const String resume =
-      'https://drive.google.com/file/d/10RWY4FA6GZRn1qK35RmD8iDhyc9e5BfM/view?usp=sharing';
+      'https://drive.google.com/file/d/1BNtBJEpp1g0RAnunHuduZe5c-fKvk1IA/view?usp=sharing';
 
   static const String gitHub = 'https://github.com/azix-khan';
 }
