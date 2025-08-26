@@ -114,7 +114,7 @@ class AboutTab extends StatelessWidget {
                 children: [
                   AboutMeData(
                     data: "Email",
-                    information: "dev.azizurrahman@gmail.com",
+                    information: "engineer.azix@gmail.com",
                   ),
                   AboutMeData(
                     data: "From",

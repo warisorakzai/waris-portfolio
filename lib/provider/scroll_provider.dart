@@ -13,7 +13,7 @@ class ScrollProvider extends ChangeNotifier {
             ? 255
             : index == 3
                 ? 250
-                : 245;
+                : 405;
     controller.animateTo(
       AppDimensions.normalize(
         offset * index.toDouble(),
@@ -30,7 +30,7 @@ class ScrollProvider extends ChangeNotifier {
             ? 360
             : index == 3
                 ? 300
-                : 310;
+                : 410;
     controller.animateTo(
       AppDimensions.normalize(
         offset * index.toDouble(),
