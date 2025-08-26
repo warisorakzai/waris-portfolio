@@ -83,6 +83,14 @@ class AboutDesktop extends StatelessWidget {
                         ),
                       ),
                       Space.y!,
+                      // Column(
+                      //   crossAxisAlignment: CrossAxisAlignment.start,
+                      //   children: kTools
+                      //       .map((e) => ToolTechWidget(
+                      //             techName: e,
+                      //           ))
+                      //       .toList(),
+                      // ),
                       Row(
                         children: kTools
                             .map((e) => ToolTechWidget(
