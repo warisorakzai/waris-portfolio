@@ -7,6 +7,9 @@ class AppsUtils {
     "assets/apps/linguamanta.png",
     "assets/apps/tourism-pakistan.jpg",
     "assets/apps/together1.png",
+    "assets/projects/whatsapp_ui1.jpeg",
+    "assets/projects/whatsapp_ui2.jpeg",
+    "assets/projects/whatsapp_ui3.jpeg",
   ];
 
   static const List<String> icons = [
@@ -17,6 +20,9 @@ class AppsUtils {
     "assets/apps/linguamanta-logo.jpg",
     "assets/apps/tourism-pakistan-logo.jpg",
     "assets/apps/together-logo.png",
+    "assets/projects/whatsapp_ui1.jpeg",
+    "assets/projects/whatsapp_ui2.jpeg",
+    "assets/projects/whatsapp_ui3.jpeg",
   ];
 
   static const List<String> titles = [
@@ -27,6 +33,9 @@ class AppsUtils {
     "Linguamanta",
     "Tourism Pakistan",
     "Together",
+    "WhatsApp UI (Chat)",
+    "WhatsApp UI (Status)",
+    "WhatsApp UI (Calls)",
   ];
 
   static const List<String> description = [
@@ -37,15 +46,21 @@ class AppsUtils {
     "Language learning application that can help you while traveling different countries.",
     "An app that can guide you while traveling in different cities of Pakistan using Google Maps.",
     "Together – a full-stack social media app featuring authentication, profiles, posts, likes, comments, follows, search, and theming, built from scratch using Flutter with BLoC state management and Firebase backend.",
+    "A clean and modern WhatsApp Chat UI clone created with Flutter.",
+    "A clean and modern WhatsApp Status UI clone created with Flutter.",
+    "A clean and modern WhatsApp Calls UI clone created with Flutter.",
   ];
 
   static const List<String> links = [
-    "https://play.google.com/store/apps/",
-    "https://github.com/azix-khan?tab=repositories",
-    "https://apps.apple.com/in/app/taxcorp-australia/id6471902666",
-    "https://play.google.com/store/apps/",
-    "https://www.apple.com/app-store/lingaumanta",
-    "https://github.com/azix-khan?tab=repositories",
-    "https://together-38380.web.app/",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
   ];
 }

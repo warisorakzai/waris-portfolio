@@ -57,13 +57,13 @@ class HomeMobile extends StatelessWidget {
                 ),
                 Space.y!,
                 Text(
-                  "A z i z",
+                  "S a a d",
                   style: AppText.h3b!.copyWith(
                     height: 1,
                   ),
                 ),
                 Text(
-                  "Ur Rahman",
+                  "Awan",
                   style: AppText.h3b!.copyWith(
                     fontFamily: 'Montserrat',
                     fontWeight: FontWeight.w100,

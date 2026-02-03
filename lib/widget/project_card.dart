@@ -11,6 +11,7 @@ class ProjectCard extends StatefulWidget {
   final String? projectIcon;
   final String projectTitle;
   final String projectDescription;
+  final bool isClickable;
   final IconData? projectIconData;
 
   const ProjectCard({
@@ -19,6 +20,7 @@ class ProjectCard extends StatefulWidget {
     this.projectIcon,
     this.projectLink,
     this.projectIconData,
+    this.isClickable = true,
     required this.projectTitle,
     required this.projectDescription,
   });
@@ -40,13 +42,13 @@ class ProjectCardState extends State<ProjectCard> {
       hoverColor: Colors.transparent,
       splashColor: Colors.transparent,
       highlightColor: Colors.transparent,
-      onTap: widget.projectLink == null
-          ? () {}
+      onTap: widget.projectLink == null || !widget.isClickable
+          ? null
           : () => openURL(
                 widget.projectLink!,
               ),
       onHover: (isHovering) {
-        if (isHovering) {
+        if (isHovering && widget.isClickable) {
           setState(() {
             isHover = true;
           });

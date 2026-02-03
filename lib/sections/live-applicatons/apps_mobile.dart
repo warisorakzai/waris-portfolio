@@ -29,6 +29,7 @@ class AppsMobileTab extends StatelessWidget {
               projectLink: AppsUtils.links[i],
               projectTitle: AppsUtils.titles[i],
               projectDescription: AppsUtils.description[i],
+              isClickable: false,
             ),
           ),
           options: CarouselOptions(

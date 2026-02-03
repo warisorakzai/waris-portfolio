@@ -110,11 +110,11 @@ class AboutDesktop extends StatelessWidget {
                             children: [
                               AboutMeData(
                                 data: "Name",
-                                information: "Aziz Ur Rahman",
+                                information: "Saad Awan",
                               ),
                               AboutMeData(
                                 data: "Age",
-                                information: "21",
+                                information: "24",
                               ),
                             ],
                           ),
@@ -124,7 +124,7 @@ class AboutDesktop extends StatelessWidget {
                             children: [
                               AboutMeData(
                                 data: "Email",
-                                information: "engineer.azix@gmail.com",
+                                information: "isaadawan1122@gmail.com",
                               ),
                               AboutMeData(
                                 data: "From",

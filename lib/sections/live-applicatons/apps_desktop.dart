@@ -29,16 +29,19 @@ class _AppsDesktopState extends State<AppsDesktop> {
             alignment: WrapAlignment.center,
             crossAxisAlignment: WrapCrossAlignment.center,
             runSpacing: AppDimensions.normalize(10),
-            children: AppsUtils.banners
+            children: AppsUtils.titles
                 .asMap()
                 .entries
                 .map(
                   (e) => ProjectCard(
-                    banner: e.value,
+                    banner: e.key < AppsUtils.banners.length
+                        ? AppsUtils.banners[e.key]
+                        : null,
                     projectIcon: AppsUtils.icons[e.key],
                     projectLink: AppsUtils.links[e.key],
                     projectTitle: AppsUtils.titles[e.key],
                     projectDescription: AppsUtils.description[e.key],
+                    isClickable: false,
                   ),
                 )
                 .toList(),

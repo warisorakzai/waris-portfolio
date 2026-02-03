@@ -1,40 +1,32 @@
 {
-    "name": "Aziz Ur Rahman",
-    "email": "azixkhan.55@gmail.com",
+    "name": "Saad Awan",
+    "email": "isaadawan1122@gmail.com",
     "subtitles": [
         "Flutter Developer",
         "A Friend :)",
         "UI/UX Designer"
     ],
-    "blackWhitePhotoURL": "https://drive.google.com/file/d/1tnO1sV9pVi22naMlBUcWZdNrbQOjGezI/view?usp=sharing",
-    "coloredPhotoURL": "https://drive.google.com/file/d/1Mt2KBorHWjmd--9DwJX8Ac7WDORzqiBc/view?usp=sharing",
+    "blackWhitePhotoURL": "assets/photos/profile.jpeg",
+    "coloredPhotoURL": "assets/photos/profile.jpeg",
     "socialLinks": [
         {
             "platform": "facebook",
-            "url": "https://facebook.com/azixkhan55"
+            "url": "https://www.facebook.com/share/1R5S1p9Nri/"
         },
         {
             "platform": "instagram",
-            "url": "https://instagram.com/azix_khan"
-        },
-        {
-            "platform": "twitter",
-            "url": "https://twitter.com/azix_khan1"
+            "url": "https://www.instagram.com/saad_awan1122"
         },
         {
             "platform": "linkedin",
-            "url": "https://www.linkedin.com/in/azixkhan"
+            "url": "https://www.linkedin.com/in/saad-awan11"
         },
         {
             "platform": "github",
-            "url": "https://github.com/azix-khan"
-        },
-        {
-            "platform": "fiverr",
-            "url": "https://fiverr.com/azix_khan"
+            "url": "https://github.com/SaadKhanAwan"
         }
     ],
-    "aboutMeHeadline": "I'm Aziz Ur Rahman, a Flutter developer and UI/UX Designer.",
+    "aboutMeHeadline": "I'm Saad Awan, a Flutter developer and UI/UX Designer.",
     "aboueMeDetails": "A Highly motivated Software Engineering student with a passion for mobile app development using Flutter and Dart. Proficient in object-oriented programming and data structures. Passionate about creating efficient and innovative solutions to meet user needs. Committed to delivering high-quality projects and continuously learning and adapting new technologies. I have been developing mobile apps for over 6 months now. I have worked in teams for various startups and helped them in launching their prototypes and got valuable learning experience. Currently working as junior flutter developer at ExtendZtech.",
     "technologies": [
         "Flutter",
@@ -71,7 +63,7 @@
         }
     ],
     "hireMe": {
-        "whatsapp": "923189065233"
+        "whatsapp": "923146950074"
     },
     "projects": [
         {
@@ -144,15 +136,15 @@
     "contact": [
         {
             "param": "address",
-            "value": "Charsadda, Pakistan"
+            "value": "Peshawar, Pakistan"
         },
         {
             "param": "phone",
-            "value": "+92 318 9065233"
+            "value": "+92 314 6950074"
         },
         {
             "param": "email",
-            "value": "azixkhan.55@gmail.com"
+            "value": "isaadawan1122@gmail.com"
         }
     ]
 }

@@ -46,20 +46,20 @@ class ProjectUtils {
     "An amazing Ui of threads App developed using Flutter. Having functionality of different assets.",
     "A user-friendly UI designed for seamless money transfers. Simplify your transactions with an intuitive interface, ensuring speedy and hassle-free financial exchanges.",
     "A concept app for Sign Up and Sign In UI connected with api's.",
-    "Its my resturent appication, web app and desktop application also. A food ordering app, the whole design I developed here is an inspiration for me."
+    "Its my resturent appication, web app and desktop application also. A food ordering app, the whole design I developed here is an inspiration for me.",
   ];
 
   static const List<String> links = [
-    "https://github.com/azix-khan/news-app",
-    "https://github.com/azix-khan/linkedin-clone",
-    "https://github.com/azix-khan/todo_app",
-    "https://github.com/azix-khan/mytasks",
-    "https://github.com/azix-khan/covid-19",
-    "https://github.com/azix-khan/multi_role_app ",
-    "https://github.com/azix-khan/self-evalution ",
-    "https://github.com/azix-khan/threads_app_ui ",
-    "https://github.com/azix-khan/easy_transfer ",
-    "https://github.com/azix-khan/Sign_Up",
-    "https://github.com/azix-khan?tab=repositories",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
   ];
 }

@@ -11,10 +11,10 @@ class StaticUtils {
   static const String hi = 'assets/hi.gif';
 
   // photos
-  static const String mobilePhoto = 'assets/photos/mobile.png';
-  static const String coloredPhoto = 'assets/photos/colored.png';
-  static const String blackWhitePhoto = 'assets/photos/black-white.png';
-  static const String colorLightPhoto = 'assets/photos/color-light.png';
+  static const String mobilePhoto = 'assets/photos/profile.jpeg';
+  static const String coloredPhoto = 'assets/photos/profile.jpeg';
+  static const String blackWhitePhoto = 'assets/photos/profile.jpeg';
+  static const String colorLightPhoto = 'assets/photos/profile.jpeg';
 
 // getting the image on the current theme
   static String getImagePath(Brightness currentTheme) {
@@ -40,26 +40,21 @@ class StaticUtils {
   static const List<String> socialIconURL = [
     "https://img.icons8.com/metro/208/ffffff/facebook-new--v2.png",
     "https://img.icons8.com/ios-glyphs/480/ffffff/instagram-new.png",
-    "https://img.icons8.com/android/480/ffffff/twitter.png",
     "https://img.icons8.com/metro/308/ffffff/linkedin.png",
     "https://img.icons8.com/material-rounded/384/ffffff/github.png",
-    "https://img.icons8.com/ios-filled/50/fiverr--v2.png"
   ];
 
   static const List<String> socialLinks = [
-    "https://www.facebook.com/azixkhan55",
-    "https://www.instagram.com/azix_khan",
-    "https://twitter.com/azix_khan1",
-    "https://www.linkedin.com/in/azixkhan",
-    "https://github.com/azix-khan",
-    "https://www.fiverr.com/azix_khan",
-    // "https://profile.indeed.com/p/azizu-lbs8ss0"
+    "https://www.facebook.com/share/1R5S1p9Nri/",
+    "https://www.instagram.com/saad_awan1122",
+    "https://www.linkedin.com/in/saad-awan11",
+    "https://github.com/SaadKhanAwan",
   ];
 
   static const String resume =
       'https://drive.google.com/file/d/1Egrvk935_qvFaw3e_z4PHs1yeUb_C984/view?usp=sharing';
 
-  static const String gitHub = 'https://github.com/azix-khan';
+  static const String gitHub = 'https://github.com/SaadKhanAwan';
 }
 
 class BodyUtils {
@@ -77,8 +72,6 @@ class BodyUtils {
 // image change according to the theme
 class ThemeUtils {
   static String getImagePath(Brightness currentTheme) {
-    return currentTheme == Brightness.light
-        ? 'assets/photos/color-light.png'
-        : 'assets/photos/black-white.png';
+    return 'assets/photos/profile.jpeg';
   }
 }
