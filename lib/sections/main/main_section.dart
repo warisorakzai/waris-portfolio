@@ -36,16 +36,34 @@ class _MainPageState extends State<MainPage> {
     return Scaffold(
       key: drawerProvider.key,
       extendBodyBehindAppBar: true,
+      backgroundColor: Theme.of(context).brightness == Brightness.light
+          ? Colors.transparent
+          : null,
       drawer: !Responsive.isDesktop(context) ? const _MobileDrawer() : null,
-      body: SafeArea(
-        child: Stack(
-          children: [
-            const _Body(),
-            const ArrowOnTop(),
-            Responsive.isTablet(context) || Responsive.isMobile(context)
-                ? const _NavBarTablet()
-                : const _NavbarDesktop(),
-          ],
+      body: Container(
+        decoration: Theme.of(context).brightness == Brightness.light
+            ? const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    Color(0xFFFFF8E1),
+                    Color(0xFFE1F5FE),
+                    Color(0xFFF3E5F5),
+                  ],
+                ),
+              )
+            : null,
+        child: SafeArea(
+          child: Stack(
+            children: [
+              const _Body(),
+              const ArrowOnTop(),
+              Responsive.isTablet(context) || Responsive.isMobile(context)
+                  ? const _NavBarTablet()
+                  : const _NavbarDesktop(),
+            ],
+          ),
         ),
       ),
     );

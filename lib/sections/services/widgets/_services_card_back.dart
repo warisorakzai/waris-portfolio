@@ -69,20 +69,19 @@ class _ServiceCardBackWidget extends StatelessWidget {
                           MaterialButton(
                             height: 40.0,
                             onPressed: () => openURL(
-                              'https://www.fiverr.com/azix_khan',
+                              'mailto:isaadawan1122@gmail.com',
                             ),
-                            color: const Color(0xff13A800),
+                            color: const Color(0xff4285F4),
                             child: Row(
                               mainAxisSize: MainAxisSize.min,
                               children: [
-                                Image.network(
-                                  'https://img.icons8.com/ios/50/000000/fiverr--v2.png',
-                                  height: 35.0,
+                                const Icon(
+                                  Icons.mail,
                                   color: Colors.white,
                                 ),
                                 Space.x!,
                                 Text(
-                                  'Fiverr',
+                                  'Email',
                                   style: AppText.l1!.copyWith(
                                     color: Colors.white,
                                   ),

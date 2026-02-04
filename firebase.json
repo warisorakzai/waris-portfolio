@@ -1,0 +1,14 @@
+{
+    "flutter": {
+        "platforms": {
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "portfolio-hosting-f46cd",
+                    "configurations": {
+                        "web": "1:624098065265:web:36699eec4e826bb465d4d0"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,3 +1,4 @@
+import 'package:azixkhan/sections/experience/experience.dart';
 import 'package:azixkhan/sections/live-applicatons/apps.dart';
 import 'package:flutter/material.dart';
 import 'package:azixkhan/sections/about/about.dart';
@@ -15,6 +16,8 @@ class StaticUtils {
   static const String coloredPhoto = 'assets/photos/profile.jpeg';
   static const String blackWhitePhoto = 'assets/photos/profile.jpeg';
   static const String colorLightPhoto = 'assets/photos/profile.jpeg';
+  static const String profileWithoutBG =
+      'assets/photos/profile_without-background.png';
 
 // getting the image on the current theme
   static String getImagePath(Brightness currentTheme) {
@@ -22,10 +25,9 @@ class StaticUtils {
   }
 
   // work
-  static const String extendztech = 'assets/work/extendztech.jpg';
   static const String encoder = 'assets/work/encoder.png';
   static const String cusit = 'assets/work/cusit.png';
-  static const String autop = 'assets/work/autop.jpg';
+  static const String tritech = 'assets/work/tritech.png';
   static const String internee = 'assets/work/internee.jpg';
   static const String growintern = 'assets/work/growintern.png';
 
@@ -52,7 +54,7 @@ class StaticUtils {
   ];
 
   static const String resume =
-      'https://drive.google.com/file/d/1Egrvk935_qvFaw3e_z4PHs1yeUb_C984/view?usp=sharing';
+      'https://drive.google.com/file/d/1ELSOBr8P29-yIKAoLp3JMcMvLtb1sYxO/view?usp=sharing';
 
   static const String gitHub = 'https://github.com/SaadKhanAwan';
 }
@@ -62,6 +64,7 @@ class BodyUtils {
     HomePage(),
     About(),
     Services(),
+    Experience(),
     Apps(),
     Projects(),
     Contact(),
@@ -69,9 +72,8 @@ class BodyUtils {
   ];
 }
 
-// image change according to the theme
 class ThemeUtils {
   static String getImagePath(Brightness currentTheme) {
-    return 'assets/photos/profile.jpeg';
+    return 'assets/photos/profile_without-background.png';
   }
 }

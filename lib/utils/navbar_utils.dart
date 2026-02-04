@@ -5,6 +5,7 @@ class NavBarUtils {
     'HOME',
     'ABOUT',
     'SERVICES',
+    'EXPERIENCE',
     'PROJECTS',
     'CONTACT',
   ];
@@ -13,6 +14,7 @@ class NavBarUtils {
     Icons.home,
     Icons.person,
     Icons.work,
+    Icons.history,
     Icons.build,
     Icons.settings,
     Icons.contact_page,
