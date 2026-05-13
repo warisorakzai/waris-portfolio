@@ -96,11 +96,11 @@ class AboutMobile extends StatelessWidget {
           ),
           const AboutMeData(
             data: "Name",
-            information: "Saad Awan",
+            information: "Abdul Waris",
           ),
           const AboutMeData(
             data: "Email",
-            information: "isaadawan1122@gmail.com",
+            information: "aw573811@gmail.com",
           ),
           Space.y!,
           OutlinedButton(

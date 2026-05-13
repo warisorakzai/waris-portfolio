@@ -69,7 +69,7 @@ class _ServiceCardBackWidget extends StatelessWidget {
                           MaterialButton(
                             height: 40.0,
                             onPressed: () => openURL(
-                              'mailto:isaadawan1122@gmail.com',
+                              'mailto:aw573811@gmail.com',
                             ),
                             color: const Color(0xff4285F4),
                             child: Row(

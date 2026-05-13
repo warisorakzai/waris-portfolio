@@ -12,12 +12,11 @@ class StaticUtils {
   static const String hi = 'assets/hi.gif';
 
   // photos
-  static const String mobilePhoto = 'assets/photos/profile.jpeg';
-  static const String coloredPhoto = 'assets/photos/profile.jpeg';
-  static const String blackWhitePhoto = 'assets/photos/profile.jpeg';
-  static const String colorLightPhoto = 'assets/photos/profile.jpeg';
-  static const String profileWithoutBG =
-      'assets/photos/profile_without-background.png';
+  static const String mobilePhoto = 'assets/photos/jpeg';
+  static const String coloredPhoto = 'assets/photos/mine2.jpg';
+  static const String blackWhitePhoto = 'assets/photos/mine2.jpeg';
+  static const String colorLightPhoto = 'assets/photos/mine2.jpeg';
+  static const String profileWithoutBG = 'assets/photos/mine-Photoroom.png';
 
 // getting the image on the current theme
   static String getImagePath(Brightness currentTheme) {
@@ -25,8 +24,8 @@ class StaticUtils {
   }
 
   // work
-  static const String encoder = 'assets/work/encoder.png';
-  static const String cusit = 'assets/work/cusit.png';
+  static const String encoder = 'assets/work/fluxtonx.png';
+  static const String cusit = 'assets/work/inu.png';
   static const String tritech = 'assets/work/tritech.png';
   static const String internee = 'assets/work/internee.jpg';
   static const String growintern = 'assets/work/growintern.png';
@@ -47,16 +46,16 @@ class StaticUtils {
   ];
 
   static const List<String> socialLinks = [
-    "https://www.facebook.com/share/1R5S1p9Nri/",
-    "https://www.instagram.com/saad_awan1122",
-    "https://www.linkedin.com/in/saad-awan11",
-    "https://github.com/SaadKhanAwan",
+    "https://www.facebook.com/share/1GHb624sck/",
+    "https://www.instagram.com/waris_khan_orakzai?igsh=cHU4N2tpdHZqaGR4",
+    "https://www.linkedin.com/in/waris-abdul/",
+    "https://github.com/warisorakzai",
   ];
 
   static const String resume =
       'https://drive.google.com/file/d/1ELSOBr8P29-yIKAoLp3JMcMvLtb1sYxO/view?usp=sharing';
 
-  static const String gitHub = 'https://github.com/SaadKhanAwan';
+  static const String gitHub = 'https://github.com/warisorakzai';
 }
 
 class BodyUtils {
@@ -74,6 +73,6 @@ class BodyUtils {
 
 class ThemeUtils {
   static String getImagePath(Brightness currentTheme) {
-    return 'assets/photos/profile_without-background.png';
+    return 'assets/photos/mine2.jpg';
   }
 }

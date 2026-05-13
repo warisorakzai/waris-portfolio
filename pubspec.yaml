@@ -50,13 +50,14 @@ dependencies:
   # carousel_slider: ^4.2.1
   carousel_slider: ^5.0.0
   animated_text_kit: ^4.2.2
-  font_awesome_flutter: ^10.6.0
 
   # state management
   provider: ^6.1.1
 
   # cache
   shared_preferences: ^2.2.2
+  font_awesome_flutter: ^10.9.1
+  # firebase_core: ^4.4.0
 
 dev_dependencies:
   flutter_test:

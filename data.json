@@ -1,13 +1,13 @@
 {
-    "name": "Saad Awan",
-    "email": "isaadawan1122@gmail.com",
+    "name": "Abdul Waris",
+    "email": "aw573811@gmail.com",
     "subtitles": [
         "Flutter Developer",
         "A Friend :)",
         "UI/UX Designer"
     ],
-    "blackWhitePhotoURL": "assets/photos/profile.jpeg",
-    "coloredPhotoURL": "assets/photos/profile.jpeg",
+    "blackWhitePhotoURL": "assets/photos/mine2.jpeg",
+    "coloredPhotoURL": "assets/photos/mine2.jpg",
     "socialLinks": [
         {
             "platform": "facebook",
@@ -26,7 +26,7 @@
             "url": "https://github.com/SaadKhanAwan"
         }
     ],
-    "aboutMeHeadline": "I'm Saad Awan, a Flutter developer and UI/UX Designer.",
+    "aboutMeHeadline": "I'm  Abdul Waris, a Flutter developer and UI/UX Designer.",
     "aboueMeDetails": "A Highly motivated Software Engineering student with a passion for mobile app development using Flutter and Dart. Proficient in object-oriented programming and data structures. Passionate about creating efficient and innovative solutions to meet user needs. Committed to delivering high-quality projects and continuously learning and adapting new technologies. I have been developing mobile apps for over 6 months now. I have worked in teams for various startups and helped them in launching their prototypes and got valuable learning experience. Currently working as flutter developer at ExtendZtech.",
     "technologies": [
         "Flutter",
@@ -140,11 +140,11 @@
         },
         {
             "param": "phone",
-            "value": "+92 314 6950074"
+            "value": "+92 301 8898093"
         },
         {
             "param": "email",
-            "value": "isaadawan1122@gmail.com"
+            "value": "aw573811@gmail.com"
         }
     ]
 }

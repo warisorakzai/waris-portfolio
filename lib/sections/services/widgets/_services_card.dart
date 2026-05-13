@@ -8,7 +8,6 @@ class _ServiceCard extends StatefulWidget {
   final String serviceDescription;
 
   const _ServiceCard({
-    super.key,
     required this.serviceIcon,
     required this.serviceTitle,
     required this.serviceDescription,

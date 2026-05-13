@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:azixkhan/configs/configs.dart';
 
 import 'package:azixkhan/utils/utils.dart';
-import 'package:azixkhan/widget/social_links.dart';
 
 class HomeMobile extends StatelessWidget {
   const HomeMobile({super.key});
@@ -57,13 +56,13 @@ class HomeMobile extends StatelessWidget {
                 ),
                 Space.y!,
                 Text(
-                  "S a a d",
+                  "Abdul",
                   style: AppText.h3b!.copyWith(
                     height: 1,
                   ),
                 ),
                 Text(
-                  "Awan",
+                  "W a r i s",
                   style: AppText.h3b!.copyWith(
                     fontFamily: 'Montserrat',
                     fontWeight: FontWeight.w100,
@@ -101,7 +100,7 @@ class HomeMobile extends StatelessWidget {
                   ],
                 ),
                 Space.y!,
-                const SocialLinks(),
+                // const SocialLinks(),
               ],
             ),
           ),

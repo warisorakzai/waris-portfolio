@@ -20,7 +20,7 @@ class Footer extends StatelessWidget {
               "Developed with 💙 in ",
             ),
             InkWell(
-              onTap: () => openURL("https://github.com/SaadKhanAwan/"),
+              onTap: () => openURL("https://github.com/warisorakzai"),
               child: const Text(
                 "Flutter",
                 style: TextStyle(color: Colors.blue),

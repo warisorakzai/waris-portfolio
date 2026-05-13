@@ -15,7 +15,7 @@ class ContactUtils {
 
   static const List<String> details = [
     "Khyber Pakhtunkhwa, Peshawar, Pakistan",
-    "(+92) 314 6950074",
-    "isaadawan1122@gmail.com",
+    "(+92) 3018898093",
+    "aw573811@gmail.com",
   ];
 }

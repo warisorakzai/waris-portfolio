@@ -4,7 +4,6 @@ import 'package:azixkhan/animations/entrance_fader.dart';
 import 'package:azixkhan/configs/configs.dart';
 import 'package:azixkhan/utils/utils.dart';
 
-import 'package:azixkhan/widget/social_links.dart';
 
 class HomeTab extends StatelessWidget {
   const HomeTab({super.key});
@@ -69,14 +68,14 @@ class HomeTab extends StatelessWidget {
                 ),
                 Space.y1!,
                 Text(
-                  "S a a d",
+                  "Abdul",
                   style: AppText.h1!.copyWith(
                     fontFamily: 'Montserrat',
                     fontWeight: FontWeight.w100,
                   ),
                 ),
                 Text(
-                  "Awan",
+                  "W a r i s",
                   style: AppText.h1b!.copyWith(
                     height: 1,
                   ),
@@ -115,7 +114,7 @@ class HomeTab extends StatelessWidget {
                   ),
                 ),
                 Space.y2!,
-                const SocialLinks(),
+                // const SocialLinks(),
               ],
             ),
           ),

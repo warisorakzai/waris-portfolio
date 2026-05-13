@@ -8,7 +8,7 @@ import 'package:url_strategy/url_strategy.dart';
 import 'package:azixkhan/configs/core_theme.dart' as theme;
 
 void main() {
-  WidgetsFlutterBinding.ensureInitialized();
+  // WidgetsFlutterBinding.ensureInitialized();
   setPathUrlStrategy();
   runApp(const MyApp());
 }
@@ -62,7 +62,7 @@ class _MaterialChildState extends State<MaterialChild> {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Saad Awan',
+      title: 'Abdul Waris',
       theme: theme.themeLight,
       darkTheme: theme.themeDark,
       themeMode: widget.provider.themeMode,
