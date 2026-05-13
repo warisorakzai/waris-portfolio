@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:azixkhan/configs/configs.dart';
 import 'package:azixkhan/constants.dart';
 import 'package:azixkhan/utils/about_utils.dart';
-
 import 'package:azixkhan/utils/utils.dart';
 import 'package:azixkhan/utils/work_utils.dart';
 import 'package:azixkhan/widget/about_me_data.dart';
@@ -20,164 +19,223 @@ class AboutDesktop extends StatelessWidget {
     double height = MediaQuery.of(context).size.height;
     double width = MediaQuery.of(context).size.width;
 
-    return Container(
-      padding: Space.h,
-      child: Column(
-        children: [
-          const CustomSectionHeading(
-            text: '\nAbout Me',
-          ),
-          const CustomSectionSubHeading(
-            text: 'Get to know me :)',
-          ),
-          Space.y1!,
-          Row(
-            children: [
-              Expanded(
-                child: Image.asset(
-                  StaticUtils.coloredPhoto,
-                  height: height * 0.7,
-                ),
-              ),
-              Expanded(
-                flex: width < 1230 ? 2 : 1,
-                child: Container(
-                  padding: EdgeInsets.only(left: width < 1230 ? 25.0 : 0),
-                  child: Column(
+    bool isMobile = width < 900;
+
+    return SingleChildScrollView(
+      child: Container(
+        width: width,
+        padding: Space.h!,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const CustomSectionHeading(
+              text: '\nAbout Me',
+            ),
+
+            const CustomSectionSubHeading(
+              text: 'Get to know me :)',
+            ),
+
+            Space.y1!,
+
+            /// RESPONSIVE LAYOUT
+            isMobile
+                ? Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        'Who am I?',
-                        style: AppText.b1!.copyWith(
-                          color: AppTheme.c!.primary,
+                      /// IMAGE
+                      Center(
+                        child: Image.asset(
+                          StaticUtils.coloredPhoto,
+                          height: 300,
+                          fit: BoxFit.contain,
                         ),
                       ),
+
                       Space.y1!,
-                      Text(
-                        AboutUtils.aboutMeHeadline,
-                        style: AppText.b1b!.copyWith(
-                          fontFamily: 'Montserrat',
+
+                      /// CONTENT
+                      _buildContent(width),
+                    ],
+                  )
+                : Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      /// IMAGE
+                      Expanded(
+                        child: Center(
+                          child: Image.asset(
+                            StaticUtils.coloredPhoto,
+                            height: height * 0.7,
+                            fit: BoxFit.contain,
+                          ),
                         ),
                       ),
-                      Space.y!,
-                      Text(
-                        AboutUtils.aboutMeDetail,
-                        style: AppText.b2!.copyWith(
-                          height: 2,
-                          letterSpacing: 1.1,
-                          fontFamily: 'Montserrat',
-                          fontSize: AppDimensions.normalize(5),
-                        ),
-                        textAlign: TextAlign.justify,
-                      ),
-                      Space.y!,
-                      Divider(
-                        color: Colors.grey[800],
-                        thickness: AppDimensions.normalize(0.5),
-                      ),
-                      Space.y!,
-                      Text(
-                        'Technologies I have worked with:',
-                        style: AppText.l1!.copyWith(
-                          color: AppTheme.c!.primary,
-                        ),
-                      ),
-                      Space.y!,
-                      // Column(
-                      //   crossAxisAlignment: CrossAxisAlignment.start,
-                      //   children: kTools
-                      //       .map((e) => ToolTechWidget(
-                      //             techName: e,
-                      //           ))
-                      //       .toList(),
-                      // ),
-                      Row(
-                        children: kTools
-                            .map((e) => ToolTechWidget(
-                                  techName: e,
-                                ))
-                            .toList(),
-                      ),
-                      Space.y!,
-                      Divider(
-                        color: Colors.grey[800],
-                        thickness: AppDimensions.normalize(0.5),
-                      ),
-                      const Row(
-                        children: [
-                          Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              AboutMeData(
-                                data: "Name",
-                                information: "Saad Awan",
-                              ),
-                              AboutMeData(
-                                data: "Age",
-                                information: "24",
-                              ),
-                            ],
-                          ),
-                          Spacer(),
-                          Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              AboutMeData(
-                                data: "Email",
-                                information: "isaadawan1122@gmail.com",
-                              ),
-                              AboutMeData(
-                                data: "From",
-                                information:
-                                    "Khyber Pakhtunkhwa, Peshawar, Pakistan",
-                              ),
-                            ],
-                          ),
-                        ],
-                      ),
-                      Space.y1!,
-                      Row(
-                        children: [
-                          SizedBox(
-                            height: AppDimensions.normalize(13),
-                            width: AppDimensions.normalize(40),
-                            child: OutlinedButton(
-                              onPressed: () =>
-                                  html.window.open(StaticUtils.resume, 'pdf'),
-                              child: const Text(
-                                "Resume",
-                              ),
-                            ),
-                          ),
-                          Space.x1!,
-                          Container(
-                            color: Colors.grey[900]!,
-                            width: AppDimensions.normalize(30),
-                            height: AppDimensions.normalize(0.5),
-                          ),
-                          ...WorkUtils.logos.asMap().entries.map(
-                                (e) => Expanded(
-                                  child: CommunityIconBtn(
-                                    icon: e.value,
-                                    link: WorkUtils.communityLinks[e.key],
-                                    height:
-                                        WorkUtils.communityLogoHeight[e.key],
-                                  ),
-                                ),
-                              )
-                        ],
+
+                      Space.x1!,
+
+                      /// CONTENT
+                      Expanded(
+                        flex: width < 1230 ? 2 : 1,
+                        child: _buildContent(width),
                       ),
                     ],
                   ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildContent(double width) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        /// WHO AM I
+        Text(
+          'Who am I?',
+          style: AppText.b1!.copyWith(
+            color: AppTheme.c!.primary,
+          ),
+        ),
+
+        Space.y1!,
+
+        /// HEADLINE
+        Text(
+          AboutUtils.aboutMeHeadline,
+          style: AppText.b1b!.copyWith(
+            fontFamily: 'Montserrat',
+          ),
+        ),
+
+        Space.y!,
+
+        /// DETAIL
+        Text(
+          AboutUtils.aboutMeDetail,
+          style: AppText.b2!.copyWith(
+            height: 1.8,
+            letterSpacing: 1,
+            fontFamily: 'Montserrat',
+            fontSize: AppDimensions.normalize(5),
+          ),
+          textAlign: TextAlign.justify,
+        ),
+
+        Space.y!,
+
+        Divider(
+          color: Colors.grey[800],
+          thickness: AppDimensions.normalize(0.5),
+        ),
+
+        Space.y!,
+
+        /// TECHNOLOGIES
+        Text(
+          'Technologies I have worked with:',
+          style: AppText.l1!.copyWith(
+            color: AppTheme.c!.primary,
+          ),
+        ),
+
+        Space.y!,
+
+        /// TECH STACK
+        Wrap(
+          spacing: 10,
+          runSpacing: 10,
+          children: kTools
+              .map(
+                (e) => ToolTechWidget(
+                  techName: e,
+                ),
+              )
+              .toList(),
+        ),
+
+        Space.y!,
+
+        Divider(
+          color: Colors.grey[800],
+          thickness: AppDimensions.normalize(0.5),
+        ),
+
+        Space.y!,
+
+        /// PERSONAL INFO
+        const Wrap(
+          spacing: 40,
+          runSpacing: 20,
+          children: [
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                AboutMeData(
+                  data: "Name",
+                  information: "Abdul Waris",
+                ),
+                AboutMeData(
+                  data: "Age",
+                  information: "24",
+                ),
+              ],
+            ),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                AboutMeData(
+                  data: "Email",
+                  information: "aw573811@gmail.com",
+                ),
+                AboutMeData(
+                  data: "From",
+                  information: "Khyber Pakhtunkhwa, Peshawar, Pakistan",
+                ),
+              ],
+            ),
+          ],
+        ),
+
+        Space.y1!,
+
+        /// RESUME + SOCIALS
+        Wrap(
+          spacing: 15,
+          runSpacing: 15,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            SizedBox(
+              height: AppDimensions.normalize(13),
+              width: AppDimensions.normalize(40),
+              child: OutlinedButton(
+                onPressed: () {
+                  html.window.open(
+                    StaticUtils.resume,
+                    'pdf',
+                  );
+                },
+                child: const Text(
+                  "Resume",
                 ),
               ),
-              Container(
-                width: width < 1230 ? width * 0.05 : width * 0.1,
-              ),
-            ],
-          )
-        ],
-      ),
+            ),
+            Container(
+              color: Colors.grey[900]!,
+              width: 40,
+              height: 1,
+            ),
+            ...WorkUtils.logos.asMap().entries.map(
+                  (e) => CommunityIconBtn(
+                    icon: e.value,
+                    link: WorkUtils.communityLinks[e.key],
+                    height: WorkUtils.communityLogoHeight[e.key],
+                  ),
+                ),
+          ],
+        ),
+      ],
     );
   }
 }

@@ -1,10 +1,10 @@
 import 'package:animated_text_kit/animated_text_kit.dart';
+import 'package:azixkhan/widget/social_links.dart';
 import 'package:flutter/material.dart';
 import 'package:azixkhan/animations/entrance_fader.dart';
 import 'package:azixkhan/configs/configs.dart';
 
 import 'package:azixkhan/utils/utils.dart';
-import 'package:azixkhan/widget/social_links.dart';
 
 class HomeDesktop extends StatelessWidget {
   const HomeDesktop({super.key});
@@ -70,13 +70,13 @@ class HomeDesktop extends StatelessWidget {
                 ),
                 Space.y1!,
                 Text(
-                  "S a a d",
+                  "Abdul",
                   style: AppText.h1!.copyWith(
                     height: 1,
                   ),
                 ),
                 Text(
-                  "Awan",
+                  "W a r i s",
                   style: AppText.h1b!.copyWith(
                     fontFamily: 'Montserrat',
                     fontWeight: FontWeight.w100,

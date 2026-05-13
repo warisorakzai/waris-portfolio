@@ -10,10 +10,10 @@ class WorkUtils {
   ];
 
   static const List<String> communityLinks = [
-    "https://www.cusit.edu.pk/",
+    "https://inu.edu.pk/",
     "https://www.tritech.com.pk/",
     "https://www.internee.pk/",
-    "https://www.encoderbytes.com/",
+    "https://fluxtonx.com/",
     "https://www.growintern.com/",
   ];
 

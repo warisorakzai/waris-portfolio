@@ -3,7 +3,7 @@
 part of '../main_section.dart';
 
 class _MobileDrawer extends StatelessWidget {
-  const _MobileDrawer({super.key});
+  const _MobileDrawer();
 
   @override
   Widget build(BuildContext context) {

@@ -2,18 +2,18 @@ import 'package:flutter/material.dart';
 
 class ExperienceUtils {
   static const List<String> titles = [
-    "Flutter Developer",
+    // "Flutter Developer",
     "Flutter Developer Intern",
   ];
 
   static const List<String> company = [
     "TriTech Solutions",
-    "Encoder Bytes",
+    // "Encoder Bytes",
   ];
 
   static const List<String> duration = [
-    "2024 - Present",
-    "2023 - 2024",
+    "2025(oct) - Present",
+    // "2023 - 2024",
   ];
 
   static const List<String> description = [
